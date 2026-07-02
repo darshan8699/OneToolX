@@ -1,0 +1,178 @@
+import { StyleSheet } from 'react-native';
+import { Spacing } from '@/theme';
+
+export const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+  },
+  header: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    justifyContent: 'space-between',
+    paddingHorizontal: Spacing.three,
+    paddingTop: Spacing.four,
+    paddingBottom: Spacing.two,
+  },
+  backButton: {
+    paddingVertical: Spacing.one,
+    paddingHorizontal: Spacing.two,
+  },
+  backButtonText: {
+    color: '#3c87f7',
+    fontSize: 16,
+    fontWeight: '600',
+  },
+  headerTitle: {
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+  scrollContent: {
+    paddingHorizontal: Spacing.three,
+    paddingBottom: Spacing.six,
+  },
+  tabBar: {
+    flexDirection: 'row',
+    borderRadius: Spacing.four,
+    padding: Spacing.one,
+    marginVertical: Spacing.two,
+  },
+  tabItem: {
+    flex: 1,
+    paddingVertical: Spacing.two,
+    alignItems: 'center',
+    borderRadius: Spacing.three,
+  },
+  activeTabItem: {
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 1,
+    elevation: 1,
+  },
+  tabText: {
+    fontSize: 14,
+  },
+  cardContainer: {
+    marginTop: Spacing.two,
+    gap: Spacing.two,
+    position: 'relative',
+  },
+  unitCard: {
+    borderRadius: Spacing.four,
+    padding: Spacing.three,
+    gap: Spacing.two,
+  },
+  cardRow: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  pickerTrigger: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: Spacing.one,
+    paddingHorizontal: Spacing.three,
+    borderRadius: Spacing.three,
+    gap: Spacing.one,
+  },
+  unitCode: {
+    fontSize: 16,
+  },
+  chevron: {
+    fontSize: 10,
+    opacity: 0.5,
+  },
+  valueContainer: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    flex: 1,
+    justifyContent: 'flex-end',
+    gap: Spacing.one,
+    overflow: 'hidden',
+  },
+  valueText: {
+    fontSize: 32,
+    fontWeight: '600',
+    textAlign: 'right',
+  },
+  unitName: {
+    fontSize: 12,
+  },
+  swapButton: {
+    width: 44,
+    height: 44,
+    borderRadius: 22,
+    justifyContent: 'center',
+    alignItems: 'center',
+    alignSelf: 'center',
+    marginVertical: -Spacing.two,
+    zIndex: 10,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 3,
+    elevation: 3,
+  },
+  swapIcon: {
+    fontSize: 20,
+    fontWeight: 'bold',
+  },
+  negButton: {
+    alignSelf: 'center',
+    paddingVertical: Spacing.two,
+    paddingHorizontal: Spacing.four,
+    borderRadius: Spacing.three,
+    marginTop: Spacing.two,
+    marginBottom: Spacing.one,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 1 },
+    shadowOpacity: 0.05,
+    shadowRadius: 1,
+    elevation: 1,
+  },
+  negButtonText: {
+    fontSize: 14,
+    color: '#3c87f7',
+  },
+  modalOverlay: {
+    position: 'absolute',
+    top: Spacing.three,
+    left: 0,
+    right: 0,
+    bottom: 0,
+    borderRadius: Spacing.four,
+    padding: Spacing.three,
+    zIndex: 100,
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.15,
+    shadowRadius: 10,
+    elevation: 5,
+  },
+  modalHeader: {
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+    paddingBottom: Spacing.two,
+    borderBottomWidth: 1,
+    borderBottomColor: 'rgba(0,0,0,0.1)',
+  },
+  closeButton: {
+    padding: Spacing.one,
+  },
+  modalScroll: {
+    marginTop: Spacing.two,
+    flex: 1,
+  },
+  modalItem: {
+    flexDirection: 'row',
+    alignItems: 'center',
+    paddingVertical: Spacing.two,
+    paddingHorizontal: Spacing.two,
+    borderRadius: Spacing.two,
+    marginVertical: 2,
+  },
+  modalDetails: {
+    flex: 1,
+  },
+});
